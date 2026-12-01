@@ -1,6 +1,6 @@
 # Veg Box App - Organic Veg Box
 
-Live App Link: [YAHAN APNI DUKAAN WALA LINK PASTE KARNA]
+Live App Link: `https://ais-dev-czdyurwdnhtaqjkk7d2m-228896228633.asia-east1.run.app`.
 Repo Link: https://github.com/nisha0251mba343-xing/veg-box-app
 
 ## Login
